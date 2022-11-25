@@ -2,7 +2,7 @@
 
 - clone the repo and go to root folder
 
-- `mvn build`
+- `mvn clean build`
 
 - `java -jar -Dspring.profiles.active=dev target/*.jar`
 
