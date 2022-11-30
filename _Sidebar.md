@@ -4,5 +4,5 @@
 - [[Database model]]
 - [[REST API]]
 
-**Others**
+**Side info**
 - [[Run java project]]
