@@ -1,6 +1,6 @@
 [[Home]]
 
-**Technical**
+**Technical details**
 - [[Database model]]
 - [[REST API]]
 
