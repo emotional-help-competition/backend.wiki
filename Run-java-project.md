@@ -1,9 +1,5 @@
 ## To run project locally:
 
-- clone the repo and go to root folder
-
-- `mvn clean build`
-
 - `java -jar -Dspring.profiles.active=dev target/*.jar`
 
 Local server is going to deploy on 8080 port of localhost
