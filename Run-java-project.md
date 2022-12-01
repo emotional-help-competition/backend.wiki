@@ -8,10 +8,7 @@
    - `java -jar {folder_path}/{archive_name}.jar`
 
 3. Verify that backend application is working
-4. Open your browser and go to http://localhost:8080/actuator/health
-your status should be UP
-Local server is going to deploy on 8080 port of localhost
+   -  Open your browser and go to http://localhost:8080/actuator/health
+   -  your status should be UP
 
-
-
-You should get a text response
+Local server is going to deploy on 8080 port of localhost.
