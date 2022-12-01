@@ -1,4 +1,4 @@
-## To run project locally:
+### To run project locally:
 
 > See [How to Install JDK in Windows 11?](https://makeuseof.com/windows-11-install-java-jdk/) for more details.
 
