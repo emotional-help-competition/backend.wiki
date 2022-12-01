@@ -1,7 +1,7 @@
 ## To run project locally:
 
 1. Download and setup java on your PC
-   -  Check it by running `java --version` command in cmd
+   -  check it by running `java --version` command in cmd
 
 2. Open CLI using cmd 
    -  go to the folder where you downloaded .jar archive
