@@ -1,15 +1,13 @@
 ## To run project locally:
-
+-  Download and setup java on your PC
+-  Check it by running java --version command in cmd
+-  Open CLI using cmd 
 - `java -jar -Dspring.profiles.active=dev target/*.jar`
 
 Local server is going to deploy on 8080 port of localhost
 
-If you specify profile=prod, the application should start on MySql DB,
-
-else the application should start on h2 database by default (profile=dev)
-
 ## Check the controller response:
 
-Send GET method to localhost:8080/hello
+Send GET method to localhost:8080/
 
 You should get a text response
