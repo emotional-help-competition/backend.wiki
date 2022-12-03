@@ -16,3 +16,4 @@ we will offer him simple tips to cope with emotions or work out his states in mo
 
 # Open-API [[Click]](https://emotional-help-competition.github.io/open-api/)
 
+# Deployed backend [[Click]](https://emotional-help.herokuapp.com/swagger-ui/index.html)
